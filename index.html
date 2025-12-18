@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidade – Motocred LTDA</title>
+  <meta name="description" content="Política de Privacidade da Motocred LTDA: dados coletados, finalidade, armazenamento e direitos do titular." />
+  <meta property="og:title" content="Política de Privacidade – Motocred LTDA" />
+  <meta property="og:description" content="Como a Motocred LTDA coleta, usa e protege seus dados pessoais." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#FF7A01" />
+  <style>
+    :root {
+      --brand: #FF7A01;
+      --bg: #ffffff;
+      --fg: #0f172a; /* slate-900 */
+      --muted: #475569; /* slate-600 */
+      --card: #ffffff;
+      --ring: rgba(255, 122, 1, 0.35);
+    }
+    html, body { height: 100%; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--fg);
+      background: var(--bg);
+      line-height: 1.65;
+    }
+    a { color: var(--brand); text-decoration: none; }
+    a:hover, a:focus { text-decoration: underline; outline: none; }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    .skip-link {
+      position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden;
+    }
+    .skip-link:focus { left: 12px; top: 12px; width: auto; height: auto; padding: 8px 12px; background: #000; color: #fff; border-radius: 8px; }
+
+    /* Header */
+    header {
+      background: #fff;
+      border-bottom: 1px solid #e2e8f0;
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: saturate(120%) blur(4px);
+    }
+    .brand {
+      display: flex; align-items: center; gap: 12px;
+      padding: 16px 24px;
+    }
+    .logo {
+      font-weight: 800; letter-spacing: 0.3px; font-size: 1.5rem;
+      color: var(--brand);
+    }
+    .tagline { color: var(--muted); font-size: 0.95rem; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(180deg, rgba(255,122,1,0.08), transparent 60%);
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .hero .container { padding-top: 32px; padding-bottom: 18px; }
+    h1 {
+      font-size: clamp(1.8rem, 2.5vw + 1rem, 2.5rem);
+      line-height: 1.2; margin: 0 0 8px;
+    }
+    .meta { color: var(--muted); font-size: 0.95rem; }
+
+    /* Card */
+    .card {
+      background: var(--card);
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 2px 10px rgba(2, 6, 23, 0.04);
+    }
+    .prose h2 { margin-top: 24px; font-size: 1.35rem; }
+    .prose h3 { margin-top: 18px; font-size: 1.1rem; }
+    .prose p { margin: 12px 0; }
+    .list { padding-left: 18px; }
+
+    /* Utilities */
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 18px 0 0; }
+    .btn {
+      appearance: none; border: none; cursor: pointer;
+      padding: 10px 14px; border-radius: 12px; font-weight: 600; font-size: 0.95rem;
+      background: var(--brand); color: #fff; box-shadow: 0 1px 0 rgba(0,0,0,0.06);
+    }
+    .btn.secondary { background: #0f172a; color: #fff; }
+    .btn:focus { outline: 3px solid var(--ring); outline-offset: 2px; }
+
+    /* Footer */
+    footer { border-top: 1px solid #e2e8f0; margin-top: 36px; }
+    footer .container { padding-top: 18px; padding-bottom: 32px; color: var(--muted); font-size: 0.95rem; }
+
+    /* Back to top */
+    #toTop {
+      position: fixed; right: 18px; bottom: 18px; display: none;
+      border-radius: 50%; width: 48px; height: 48px; align-items: center; justify-content: center;
+      background: #0f172a; color: #fff; border: 1px solid #0b1220; box-shadow: 0 6px 20px rgba(2,6,23,0.2);
+    }
+    #toTop:focus { outline: 3px solid var(--ring); }
+
+    /* Print */
+    @media print {
+      header, .actions, #toTop { display: none !important; }
+      .container { max-width: 100%; padding: 0; }
+      .card { border: none; box-shadow: none; border-radius: 0; }
+      a { color: black; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+  <header>
+    <div class="brand container" aria-label="Cabeçalho">
+      <div class="logo" aria-label="Logo da empresa">MotoCred</div>
+      <div class="tagline" aria-hidden="true">Transparência e segurança de dados</div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Política de Privacidade – Motocred LTDA</h1>
+      <div class="meta">Última atualização: <time id="lastUpdated" datetime="">—</time></div>
+      <div class="actions" role="group" aria-label="Ações da página">
+        <button class="btn" onclick="window.print()">Imprimir</button>
+        <a class="btn secondary" href="mailto:contato@motocred.digital">Falar com a Motocred</a>
+      </div>
+    </div>
+  </section>
+
+  <main id="conteudo" class="container">
+    <article class="card prose">
+      <p>
+        A Motocred LTDA valoriza a privacidade e a segurança dos dados de seus usuários. Esta Política de Privacidade descreve como
+        coletamos, utilizamos e protegemos as informações fornecidas no uso do nosso aplicativo.
+      </p>
+
+      <h2>1. Informações Coletadas</h2>
+      <p>Ao utilizar nosso aplicativo, podemos coletar as seguintes informações fornecidas pelo usuário:</p>
+      <ul class="list">
+        <li>Nome completo</li>
+        <li>Telefone</li>
+        <li>CPF</li>
+        <li>Data de nascimento</li>
+        <li>Renda mensal</li>
+        <li>Valor de entrada</li>
+        <li>Forma de pagamento</li>
+        <li>Moto de interesse</li>
+        <li>Informação sobre posse de CNH</li>
+      </ul>
+
+      <h2>2. Finalidade do Uso</h2>
+      <p>
+        As informações coletadas são utilizadas exclusivamente para <strong>análise interna</strong> com o objetivo de avaliar condições de
+        crédito e a viabilidade de aquisição de motocicletas por meio da Motocred LTDA.
+      </p>
+
+      <h2>3. Compartilhamento de Dados</h2>
+      <p>Não compartilhamos, vendemos ou alugamos informações pessoais dos usuários a terceiros.</p>
+
+      <h2>4. Armazenamento e Segurança</h2>
+      <p>
+        Os dados coletados são armazenados em servidores seguros no <strong>Google Cloud</strong>, com medidas técnicas e administrativas adequadas
+        para proteger as informações contra acessos não autorizados, alterações ou destruição. Embora adotemos práticas de segurança consistentes,
+        nenhum método de transmissão ou armazenamento é 100% seguro.
+      </p>
+
+      <h2>5. Direitos do Usuário</h2>
+      <p>
+        O usuário pode solicitar <strong>exclusão</strong> ou <strong>cópia</strong> de seus dados pessoais a qualquer momento, entrando em contato pelo e-mail
+        <a href="mailto:contato@motocred.digital">contato@motocred.digital</a>.
+      </p>
+
+      <h2>6. Alterações nesta Política</h2>
+      <p>
+        Esta Política de Privacidade pode ser atualizada periodicamente. Notificaremos os usuários em caso de alterações relevantes.
+      </p>
+
+      <h2>7. Contato</h2>
+      <p>
+        Para dúvidas, solicitações ou mais informações sobre esta Política de Privacidade, entre em contato:
+      </p>
+      <p>
+        <strong>Motocred LTDA</strong><br />
+        E-mail: <a href="mailto:contato@motocred.digital">contato@motocred.digital</a>
+      </p>
+    </article>
+  </main>
+
+  <button id="toTop" aria-label="Voltar ao topo" title="Voltar ao topo" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">▲</button>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Motocred LTDA. Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <script>
+    // Define a data de última atualização e o ano no rodapé
+    (function() {
+      const el = document.getElementById('lastUpdated');
+      const updated = new Date('2025-08-27T00:00:00-03:00'); // ajuste se publicar em outra data
+      const fmt = new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 'long', year: 'numeric' });
+      el.textContent = fmt.format(updated);
+      el.setAttribute('datetime', updated.toISOString());
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+
+    // Exibe botão "voltar ao topo" após rolar
+    (function() {
+      const btn = document.getElementById('toTop');
+      const onScroll = () => {
+        if (window.scrollY > 200) { btn.style.display = 'flex'; } else { btn.style.display = 'none'; }
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+  </script>
+</body>
+</html>
